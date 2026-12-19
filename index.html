@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PhygitalTerror</title>
+<link rel="icon" href="icoon.png"><link rel="apple-touch-icon" href="icoon.png">
+<meta property="og:title" content="PhygitalTerror">
+<meta property="og:url" content="https://bdn253ab.github.io/phygital-terror/">
+<meta property="og:image" content="https://bdn253ab.github.io/phygital-terror/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="live.css?v=3">
+</head>
+<body>
+<canvas id="cv" aria-label="Live-machine: drie genres die doorlopen"></canvas>
+<div id="safe" aria-hidden="true"></div>
+<div id="klaar" hidden>
+  <audio id="band"></audio>
+  <button id="luister" aria-label="Luister terug"><svg viewBox="0 0 24 24"><path id="luisterP" d="M7 4l13 8-13 8z"/></svg></button>
+  <button id="bewaar" aria-label="Bewaar als mp3">mp3</button>
+  <button id="opnieuw" aria-label="Nieuwe track beginnen"><svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 1 0 6.6 4.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M11 1l6 4-6 4z"/></svg></button>
+</div>
+<div id="hulp" hidden><div class="in">
+<h4>De machine</h4><ul>
+<li>Drie bellen: hardstyle, breakcore en terror. Ze lopen altijd alle drie mee; alleen oplichtende vormen klinken.</li>
+<li>Tik op een bel: dat genre neemt het over bij de volgende maat, klein, met een paar klanken. De rest zet je zelf aan. Tik op een vorm: aan of uit, dus je mengt de genres door elkaar.</li>
+<li>Op de telefoon zie je één genre groot en de andere twee als kleine bellen erboven. Tik op een kleine bel: die komt groot in beeld en neemt het over. Houd hem vast: hij komt alleen in beeld, zodat je er losse vormen uit kunt bijmengen.</li>
+<li>Elke bel heeft twee kicks: een grote (links) en een kleinere (onder), elk met een eigen klap en ritme. Er kunnen drie kicks tegelijk spelen.</li>
+<li>Er speelt één bas tegelijk: een nieuwe neemt het over.</li></ul>
+<h4>Een vorm</h4><ul>
+<li>Omhoog slepen of scrollen: harder. Opzij slepen: scherper.</li>
+<li>Ver slepen scheurt hem los. Op een andere vorm: die krijgt zijn ritme. In het niets: uit.</li></ul>
+<h4>De grote ring</h4><ul>
+<li>De 16 puntjes zijn het ritme: tik of veeg. Scrollen schuift het ritme op.</li>
+<li>Aan het knopje draaien: toon. In het midden tikken: live meespelen, dat wordt meteen opgenomen in het ritme.</li>
+<li>Bij een melodie (rechtsonder in de bel) wordt de ring een tekenvlak: sleep rondom om een deuntje te tekenen. Naar buiten is hoger, op dezelfde hoogte doortrekken geeft een lange toon, door het midden is stil. Tik op een noot haalt hem weg. Tik in het midden voor een ander deuntje; je eigen tekening blijft ertussen staan.</li>
+<li>De vier schuiven: volume (groter), karakter (stekelig), filter (wazig of dun), ruimte (echo).</li>
+<li>Raak je een knop aan, dan loopt er licht naar alles waar hij op werkt; de rest raakt onscherp.</li></ul>
+<h4>De vier knoppen</h4><ul>
+<li>Kegel: vasthouden bouwt op, loslaten is de klap. Rups: hakt de beat in steeds kleinere stukjes. Gat: drums weg. Mond: de stem van dit genre roept één keer, vasthouden = blijven roepen. In elke bel zit ook een mond die je aan kunt zetten.</li></ul>
+<h4>De dreun</h4><ul><li>De grote gelaagde knop (toets T): diepe bas en een dreunend loopje erbij, en het publiek gaat los. Nog een tik = uit.</li></ul>
+<h4>Klaar</h4><ul><li>Het krulpijltje: opnieuw beginnen met een schone machine. Wat je al had, blijft bewaard als rode stip bij de finishvlag.</li><li>Het driehoekje is het begin: de jam start met een klap. Druk je er tijdens het spelen op, dan begint de opname opnieuw, klein, met een paar intro-klanken.</li>
+<li>De finishvlag is het eind. De ring eromheen is na een minuut rond, maar je gaat door zolang je wilt. Daarna kun je luisteren en de mp3 bewaren.</li>
+<li>Toetsen: spatie start en finish, 1 t/m 3 genres, Q W E R de knoppen.</li></ul>
+</div></div>
+<script src="bouwer.js?v=3"></script>
+<script src="genres.js?v=3"></script>
+<script src="vormen.js?v=3"></script>
+<script src="lens.js?v=3"></script>
+<script src="stem.js?v=3"></script>
+<script src="live.js?v=3"></script>
+</body>
+</html>
